@@ -1,3 +1,9 @@
+### Version R137
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R137.1 | [Download](https://github.com/CukCuk-US/CUKCUK-COM/releases/download/R137/Sales_COM_137_0_0_1.apk) |
+
 ### Version R135
 
 | Application | Version | Download |
