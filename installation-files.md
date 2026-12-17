@@ -1,3 +1,15 @@
+### Version R145
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R141 | [Download](https://github.com/CukCuk-US/CUKCUK-COM/releases/download/R145/Sales_COM_145_0_0_0.apk) |
+
+### Version R141
+
+| Application | Version | Download |
+|---|---|---|
+| **CukCuk Mobile Sales** | R141 | [Download](https://github.com/CukCuk-US/CUKCUK-COM/releases/download/R141/Sales_COM_141_0_0_0.apk) |
+
 ### Version R137
 
 | Application | Version | Download |
